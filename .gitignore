@@ -1,0 +1,5 @@
+# Ignore the myLogs.zip file
+myLogs.zip
+
+# Ignore the myLogs folder (and all its contents)
+myLogs/
